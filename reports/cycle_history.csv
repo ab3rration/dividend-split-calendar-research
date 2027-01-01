@@ -1,1 +1,2 @@
 cycle_id,timestamp_utc,hypothesis_id,hypothesis_title,oos_events,oos_pf,oos_net_expectancy_pct,oos_t_stat,control_diff_pct,verdict,notes
+20270101_001548_a41764,2027-01-01 00:22 UTC,FORM_NT_LARGE_CAP_RECOVERY_01,Large-Cap Form NT Filing-Delay Short-Horizon Overreaction Recovery,6,0.180,-8.148,-1.38,-9.283,REJECT,"The backtest fails multiple hard kill gates: Out-of-Sample (2025–2026) has only 6 independent events (well below the minimum requirement of 60), an OOS Net Profit Factor of 0.18 (below 1.25), an OOS N"
